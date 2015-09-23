@@ -1,3 +1,5 @@
+Exemplo de envio de NFC-e
+
 ```python
 from pynfe.processamento.comunicacao import ComunicacaoSefaz
 from pynfe.entidades.cliente import Cliente
