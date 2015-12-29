@@ -21,8 +21,8 @@ nfse = serializador.consultar_nfse(emitente, 6)
 a1 = AssinaturaA1(certificado, senha, 'ginfes')
 xml = a1.assinarConsulta(nfse, retorna_string=True)
 
-con = ComunicacaoNfse(certificado, senha, homologacao)
-resposta = con.consulta('ginfes', xml)
+con = ComunicacaoNfse(certificado, senha, 'ginfes', homologacao)
+resposta = con.consulta(xml)
 
 print (resposta)
 ```
