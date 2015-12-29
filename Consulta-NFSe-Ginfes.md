@@ -1,4 +1,4 @@
-Exemplo de como consultar Nfs-e padrão Ginfes v03.
+Exemplo de como consultar Nfs-e padrão Ginfes v3.
 ```python
 from pynfe.processamento.comunicacao import ComunicacaoNfse
 from pynfe.processamento.serializacao import SerializacaoNfse
