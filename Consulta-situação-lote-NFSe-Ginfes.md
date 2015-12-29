@@ -17,8 +17,8 @@ homologacao = True
 serializador = SerializacaoNfse('ginfes')
 xml = serializador.consultar_situacao_lote(emitente, '5')
 
-con = ComunicacaoNfse(certificado, senha, homologacao)
-resposta = con.consulta_situacao_lote('ginfes', xml)
+con = ComunicacaoNfse(certificado, senha, 'ginfes', homologacao)
+resposta = con.consulta_situacao_lote(xml)
 
 print (resposta)
 ```
