@@ -16,7 +16,7 @@ from decimal import Decimal
 
 # prestador
 emitente = Emitente(
-    cnpj='24578894586123',
+    cnpj='99999999999999',
     inscricao_municipal='000000'
     )
 
@@ -24,7 +24,7 @@ emitente = Emitente(
 cliente = Cliente(
     razao_social='NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL',
     tipo_documento='Cnpj',                          #CPF ou CNPJ
-    numero_documento='00165892300547',              # numero do cpf ou cnpj
+    numero_documento='99999999999999',              # numero do cpf ou cnpj
     inscricao_municipal='1234',
     endereco_logradouro='Rua tal',
     endereco_numero='0',
@@ -41,7 +41,7 @@ cliente = Cliente(
 # serviço
 servico = Servico(
     valor_servico=Decimal('100.00'),
-    iss_retido=1,                               # 1 - Sim; 2 - Não
+    iss_retido=1,  # 1 - Sim; 2 - Não
     item_lista='0101',
     discriminacao='Mensalidade',
     # 1 – Exigível;2 – Não incidência;3 – Isenção;4 – Exportação;5 – Imunidade;
