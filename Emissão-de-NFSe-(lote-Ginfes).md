@@ -68,7 +68,6 @@ nota = NotaFiscalServico(
 
 certificado = "/home/user/certificado.pfx"
 senha = 'senha'
-uf = 'pr'
 homologacao = True
 
 # serialização
@@ -80,13 +79,8 @@ a1 = AssinaturaA1(certificado, senha, 'ginfes')
 xml = a1.assinarLote(xml)
 
 # envio
-con = ComunicacaoSefaz(uf, certificado, senha, 'ginfes', homologacao)
+con = ComunicacaoNfse(certificado, senha, 'ginfes', homologacao)
 envio = con.autorizacao(xml)
 
-# em caso de sucesso o retorno será o xml autorizado
-if envio[0] == 0:
-  print (envio[1].text)
-# em caso de erro o retorno será o xml de resposta da SEFAZ
-else:
-  print (envio[1].text)
+print (envio)
 ```
