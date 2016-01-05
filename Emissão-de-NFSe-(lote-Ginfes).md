@@ -80,7 +80,7 @@ xml = a1.assinarLote(xml)
 
 # envio
 con = ComunicacaoNfse(certificado, senha, 'ginfes', homologacao)
-envio = con.autorizacao(xml)
+envio = con.enviar_lote(xml)
 
 print (envio)
 ```
