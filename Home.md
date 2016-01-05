@@ -1,6 +1,6 @@
-Bem-vindo a wiki do PyNFe!  
+# Bem-vindo a wiki do PyNFe!  
 
-Nf-e/Nfc-e
+## Nf-e/Nfc-e
 
 [Consultar Status do Serviço](https://github.com/leotada/PyNFe/wiki/Consulta-status-do-servi%C3%A7o)
 
@@ -12,9 +12,11 @@ Nf-e/Nfc-e
 
 [Cancelar Notas](https://github.com/leotada/PyNFe/wiki/Cancelar-Nota-(Nfe-Nfse))
 
-Nfs-e
+## Nfs-e
 
-Ginfes
-[Consultar Nfs-e](https://www.google.com)
-[Emitir Nfs-e](https://www.google.com)
-[Cancelar Nfs-e](https://www.google.com)
+### Ginfes
+[Consultar Nfs-e](https://github.com/leotada/PyNFe/wiki/Consulta-NFSe-Ginfes)
+
+[Emitir Nfs-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFSe-(lote-Ginfes))
+
+[Cancelar Nfs-e](https://github.com/leotada/PyNFe/wiki/Cancelar-NFSe-Ginfes)
