@@ -48,7 +48,24 @@ servico = Servico(
     # 6 – Exigibilidade Suspensa por Decisão Judicial;7 – Exigibilidade Suspensa por ProcessoAdministrativo
     exigibilidade=1,
     codigo_municipio=obter_codigo_por_municipio('Paranavaí', 'PR'),
-    municipio_incidencia=obter_codigo_por_municipio('Paranavaí', 'PR')
+    municipio_incidencia=obter_codigo_por_municipio('Paranavaí', 'PR'),
+    # Dados opcionais
+    codigo_cnae = 6201501,
+    codigo_tributacao_municipio = '1234',
+    valor_deducoes = Decimal('10.00'),
+    valor_pis = Decimal('10.00'),
+    valor_confins = Decimal('10.00'),
+    valor_inss = Decimal('10.00'),
+    valor_ir = Decimal('10.00'),
+    valor_csll = Decimal('10.00'),
+    valor_iss = Decimal('10.00'),
+    valor_iss_retido = Decimal('10.00'),
+    valor_liquido = Decimal('10.00'),
+    outras_retencoes = Decimal('10.00'),
+    base_calculo = Decimal('10.00'),
+    aliquota = Decimal('10.00'),
+    desconto_incondicionado = Decimal('10.00'),
+    desconto_condicionado = Decimal('10.00')
     )
 
 # nota
