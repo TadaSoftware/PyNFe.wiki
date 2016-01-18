@@ -45,7 +45,6 @@ servico = Servico(
     item_lista='0101',
     discriminacao='Mensalidade',
     codigo_municipio=obter_codigo_por_municipio('Paranavaí', 'PR'),
-    municipio_incidencia=obter_codigo_por_municipio('Paranavaí', 'PR'),
     # Dados opcionais
     codigo_cnae = 6201501,
     codigo_tributacao_municipio = '1234',
