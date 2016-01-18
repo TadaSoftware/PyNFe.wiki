@@ -44,9 +44,6 @@ servico = Servico(
     iss_retido=1,  # 1 - Sim; 2 - Não
     item_lista='0101',
     discriminacao='Mensalidade',
-    # 1 – Exigível;2 – Não incidência;3 – Isenção;4 – Exportação;5 – Imunidade;
-    # 6 – Exigibilidade Suspensa por Decisão Judicial;7 – Exigibilidade Suspensa por ProcessoAdministrativo
-    exigibilidade=1,
     codigo_municipio=obter_codigo_por_municipio('Paranavaí', 'PR'),
     municipio_incidencia=obter_codigo_por_municipio('Paranavaí', 'PR'),
     # Dados opcionais
