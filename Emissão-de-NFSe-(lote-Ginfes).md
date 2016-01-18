@@ -76,8 +76,10 @@ nota = NotaFiscalServico(
     simples=1,     # 1-Sim; 2-Não
     natureza_operacao=1, #1 – Tributação no município 2 - Tributação fora do município 3 - Isenção 4 - Imune
     # 5 –Exigibilidade suspensa por decisão judicial 6 – Exigibilidade suspensa por procedimento administrativo
-    # Incentivador Cultural
-    incentivo=2,   # 1-Sim; 2-Não
+    # regime_especial=1, # Regime Especial de Tributação: 1 – Microempresa municipal 2 - Estimativa 
+    # 3 – Sociedade de profissionais 4 – Cooperativa 5 - Microempresário Individual (MEI) 
+    # 6 - Microempresário e Empresa de Pequeno Porte (ME EPP)
+    incentivo=2,   # Incentivador Cultural # 1-Sim; 2-Não
     serie='A1',
     tipo='1'
     )
