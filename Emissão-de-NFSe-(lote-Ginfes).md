@@ -77,6 +77,8 @@ nota = NotaFiscalServico(
     cliente=cliente,
     # Optante Simples Nacional
     simples=1,     # 1-Sim; 2-Não
+    natureza_operacao=1, #1 – Tributação no município 2 - Tributação fora do município 3 - Isenção 4 - Imune
+    # 5 –Exigibilidade suspensa por decisão judicial 6 – Exigibilidade suspensa por procedimento administrativo
     # Incentivo Fiscal
     incentivo=2,   # 1-Sim; 2-Não
     serie='A1',
