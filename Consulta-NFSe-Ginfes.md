@@ -14,15 +14,16 @@ emitente = Emitente(
 certificado = '/home/certificado.pfx'
 senha = 'senha_do_certificado'
 homologacao = True
+autorizador = 'ginfes'
 
-serializador = SerializacaoNfse('ginfes')
+serializador = SerializacaoNfse(autorizador)
 nfse = serializador.consultar_nfse(emitente, 6)
 
-a1 = AssinaturaA1(certificado, senha, 'ginfes')
+a1 = AssinaturaA1(certificado, senha, autorizador)
 xml = a1.assinarConsulta(nfse, retorna_string=True)
 
-con = ComunicacaoNfse(certificado, senha, 'ginfes', homologacao)
-resposta = con.consulta(xml)
+con = ComunicacaoNfse(certificado, senha, autorizador, homologacao)
+resposta = con.consultar(xml)
 
 print (resposta)
 ```
