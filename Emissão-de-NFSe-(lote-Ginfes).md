@@ -23,19 +23,19 @@ emitente = Emitente(
 # tomador
 cliente = Cliente(
     razao_social='NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL',
-    tipo_documento='Cnpj',                          #CPF ou CNPJ
-    numero_documento='99999999999999',              # numero do cpf ou cnpj
-    inscricao_municipal='1234',
+    tipo_documento='CNPJ',                          # CPF ou CNPJ
+    numero_documento='99999999999999',              # apenas os numero do CPF ou CNPJ
+    inscricao_municipal='1234',                     # opcional
     endereco_logradouro='Rua tal',
     endereco_numero='0',
-    endereco_complemento='Ao lado de lugar nenhum',
+    endereco_complemento='Ao lado de lugar nenhum', # opcional
     endereco_bairro='Centro',
     endereco_cod_municipio='123',
     endereco_uf='PR',
     endereco_cep='87704000',
     endereco_pais=CODIGO_BRASIL,
-    endereco_telefone='12365478945',
-    email='nome@email.com.br'
+    endereco_telefone='12365478945',                # opcional
+    email='nome@email.com.br'                       # opcional
 )
 
 # serviço
