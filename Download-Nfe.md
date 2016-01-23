@@ -6,7 +6,7 @@ Informações: [NT2012/002](http://www.nfe.fazenda.gov.br/portal/exibirArquivo.a
 from pynfe.processamento.comunicacao import ComunicacaoSefaz
 
 uf = 'pr'
-homologacao = False
+homologacao = True
 
 certificado = "certificado.pfx"                           # certificado digital do destinatário da Nf-e.
 senha = 'senha'
