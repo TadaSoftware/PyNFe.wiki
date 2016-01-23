@@ -1,5 +1,13 @@
 # Bem-vindo a wiki do PyNFe!  
 
+## Instalação
+
+[Ubuntu](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
+
+[Fedora/CentOS](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
+
+[Windows](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
+
 ## Nf-e/Nfc-e
 
 [Consultar Status do Serviço](https://github.com/leotada/PyNFe/wiki/Consulta-status-do-servi%C3%A7o)
