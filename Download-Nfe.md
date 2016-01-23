@@ -8,10 +8,14 @@ from pynfe.processamento.comunicacao import ComunicacaoSefaz
 uf = 'pr'
 homologacao = True
 
-certificado = "certificado.pfx"                           # certificado digital do destinatário da Nf-e.
+# certificado digital do destinatário da Nf-e.
+certificado = "certificado.pfx"   
+# senha do certificado digital                        
 senha = 'senha'
-cnpj = '99999999000999'                                   # cnpj do destinatário da Nf-e.
-chave = '9999999999999999999999999999999999999999999'     # chave da Nf-e contendo 44 caracteres.
+# cnpj do destinatário da Nf-e.
+cnpj = '99999999000999' 
+# chave da Nf-e contendo 44 digitos.                                  
+chave = '9999999999999999999999999999999999999999999'     
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 # informar cnpj do destinatario e chave de acesso
