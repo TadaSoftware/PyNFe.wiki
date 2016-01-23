@@ -2,11 +2,11 @@
 
 ## Instalação
 
-[Ubuntu](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
+[Ubuntu](https://github.com/leotada/PyNFe/wiki/Instala%C3%A7%C3%A3o-Ubuntu)
 
-[Fedora/CentOS](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
+[Fedora/CentOS](https://github.com/leotada/PyNFe/wiki/Instala%C3%A7%C3%A3o-Fedora-CentOS)
 
-[Windows](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
+[Windows](https://github.com/leotada/PyNFe/wiki/Instala%C3%A7%C3%A3o-Windows)
 
 ## Nf-e/Nfc-e
 
