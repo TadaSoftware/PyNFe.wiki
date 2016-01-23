@@ -1,0 +1,1 @@
+Guia para instalar o PyNFe e suas dependências no Fedora/CentOS
