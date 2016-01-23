@@ -12,6 +12,8 @@
 
 [Cancelar Notas](https://github.com/leotada/PyNFe/wiki/Cancelar-Nota-(Nfe-Nfse))
 
+[Download Nf-e](https://github.com/leotada/PyNFe/wiki/Download-Nfe)
+
 ## Nfs-e
 
 [Consultar Nfs-e](https://github.com/leotada/PyNFe/wiki/Consulta-NFSe-Ginfes)
