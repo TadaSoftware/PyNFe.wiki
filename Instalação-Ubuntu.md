@@ -2,9 +2,8 @@ Guia para instalar o PyNFe e suas dependências no Ubuntu
 
 ### Ubuntu 14.04 LTS/14.10/15.04/15.10
 
-digite na linha de comando/terminal:
-
 **pip para python 3**
+digite na linha de comando/terminal:
 ```sh
 sudo apt-get install python3-pip
 ```
