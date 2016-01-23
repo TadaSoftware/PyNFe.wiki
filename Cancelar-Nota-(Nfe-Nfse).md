@@ -36,3 +36,5 @@ envio = con.cancelar(modelo='nfce', evento=xml)               # modelo='nfce' ou
 
 print (envio)
 ```
+
+[Voltar](https://github.com/leotada/PyNFe/wiki)
