@@ -4,8 +4,16 @@ Guia para instalar o PyNFe e suas dependências no Ubuntu
 
 **xmlsec1 e openssl**
 
-digite na linha de comando/terminal do ubuntu:
+digite na linha de comando/terminal:
 ```sh
 sudo apt-get install xmlsec1
+```
+**lxml, pyopenssl e requests**
+```sh
+sudo pip3 install lxml pyopenssl requests
+```
+**suds-jurko e pyxb** (Para NFS-e)
+```sh
+sudo pip3 install suds-jurko pyxb
 ```
 NOTA: é necessário possuir senha do root.
