@@ -32,8 +32,10 @@ xml = serializador.cancelar(nota)
 a1 = AssinaturaA1(certificado, senha, autorizador)
 xml = a1.assinarCancelar(xml)
 
-con = ComunicacaoNfse(certificado, senha, homologacao)
-resposta = con.cancelar(autorizador, xml)
+con = ComunicacaoNfse(certificado, senha, autorizador, homologacao)
+resposta = con.cancelar(xml)
 
 print (resposta)
 ```
+
+[Voltar](https://github.com/leotada/PyNFe/wiki)
