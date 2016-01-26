@@ -26,6 +26,8 @@
 
 [Consultar Nfs-e](https://github.com/leotada/PyNFe/wiki/Consulta-NFSe-Ginfes)
 
+[Consultar Rps](https://github.com/leotada/PyNFe/wiki/Consultar-Rps)
+
 [Consultar Lote](https://github.com/leotada/PyNFe/wiki/Consultar-Lote-NFSe-Ginfes)
 
 [Emitir Nfs-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFSe-(lote-Ginfes))
