@@ -1,0 +1,1 @@
+Exemplo de como consultar Rps de Nfs-e padrão Ginfes v3.
