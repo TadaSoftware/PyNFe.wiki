@@ -35,7 +35,7 @@ resposta = con.consultar_lote(xml)
 print (resposta)
 ```
 Para consulta de lote a resposta irá conter o xml da nota autorizada
-ou os erros que não foi autorizada
+ou os erros para a geração.
 
 Para consulta situação do lote a resposta irá conter xml com:
 
