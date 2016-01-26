@@ -19,12 +19,18 @@ lote = '1234' # numero do protocolo recebido no envio do lote
 
 serializador = SerializacaoNfse(autorizador)
 nfse = serializador.consultar_lote(emitente, lote)
+# ou para consultar situação do lote
+# nfse = serializador.consultar_situacao_lote(emitente, lote)
 
 a1 = AssinaturaA1(certificado, senha, autorizador)
 xml = a1.assinarConsultaLote(nfse)
+# ou para assinar consulta situação do lote
+# xml = a1.assinarConsultaLote(nfse, situacao=True)
 
 con = ComunicacaoNfse(certificado, senha, autorizador, homologacao)
 resposta = con.consultar_lote(xml)
+# ou para consultar situação do lote
+# resposta = con.consultar_situacao_lote(xml)
 
 print (resposta)
 ```
