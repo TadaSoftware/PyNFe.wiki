@@ -34,3 +34,10 @@ resposta = con.consultar_lote(xml)
 
 print (resposta)
 ```
+Para consulta de lote a resposta irá conter o xml da nota autorizada
+ou os erros que não foi autorizada
+
+Para consulta situação do lote a resposta irá conter xml com:
+1 – Não Recebido; 2 – Não Processado; 3 – Processado com Erro; 4 – Processado com Sucesso;
+
+[Voltar](https://github.com/leotada/PyNFe/wiki)
