@@ -8,6 +8,8 @@
 
 [Windows](https://github.com/leotada/PyNFe/wiki/Instala%C3%A7%C3%A3o-Windows)
 
+[Mac El Capitan](https://github.com/leotada/PyNFe/wiki/Instala%C3%A7%C3%A3o-Mac-El-Capitan)
+
 ## Nf-e/Nfc-e
 
 [Consultar Status do Serviço](https://github.com/leotada/PyNFe/wiki/Consulta-status-do-servi%C3%A7o)
