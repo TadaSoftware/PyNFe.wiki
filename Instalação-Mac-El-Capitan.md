@@ -2,12 +2,7 @@ Guia para instalar o PyNFe e suas dependências no Mac El Capitan
 
 ### Mac El Capitan
 
-**pip para python 3**
-
 digite na linha de comando/terminal:
-```sh
-sudo apt-get install python3-pip
-```
 **xmlsec1 e openssl**
 ```sh
 brew install openssl
