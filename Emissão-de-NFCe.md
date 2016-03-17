@@ -131,3 +131,13 @@ else:
   print (envio[1].text)
   print (envio[2].text)
 ```
+
+Ps: Caso queira visualizar o qrcode gerado, utilize o retorno duplo do método gerar_qrcode, ex:
+
+```python
+xml_com_qrcode = SerializacaoQrcode().gerar_qrcode(token, csc, xml,retorn_qr=True)
+# xml
+xml_com_qrcode[0]
+# qrcode
+xml_com_qrcode[1]
+```
