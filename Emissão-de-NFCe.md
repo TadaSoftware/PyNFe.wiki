@@ -6,10 +6,9 @@ from pynfe.entidades.cliente import Cliente
 from pynfe.entidades.emitente import Emitente
 from pynfe.entidades.notafiscal import NotaFiscal
 from pynfe.entidades.fonte_dados import _fonte_dados
-from pynfe.processamento.serializacao import SerializacaoXML
+from pynfe.processamento.serializacao import SerializacaoXML, SerializacaoQrcode
 from pynfe.processamento.assinatura import AssinaturaA1
 from pynfe.utils.flags import CODIGO_BRASIL
-from pynfe.processamento import DanfeNfce
 from decimal import Decimal
 import datetime
 
@@ -111,26 +110,24 @@ nfce = serializador.exportar()
 a1 = AssinaturaA1(certificado, senha)
 xml = a1.assinar(nfce)
 
-# envio
-con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
-envio = con.autorizacao(modelo='nfce', nota_fiscal=xml)
-
-# utilitário para danfe que gera o qrcode
-danfe = DanfeNfce()
-
 # token de homologacao
 token = '000001'
 
 # csc de homologação
 csc = 'N4EOUTEDXCOVCGNTWLFD4OJLHBWCWJHCXC0C'
 
+# gera e adiciona o qrcode no xml NT2015/003
+xml_com_qrcode = SerializacaoQrcode().gerar_qrcode(token, csc, xml)
+
+# envio
+con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
+envio = con.autorizacao(modelo='nfce', nota_fiscal=xml_com_qrcode)
+
 # em caso de sucesso o retorno será o xml autorizado 
 if envio[0] == 0:
-  # qrcode para impressão no danfe
-  a = danfe.gerar_qrcode(token, csc, envio[1], uf)
-  print (a)
   print (envio[1].text)
 # em caso de erro o retorno será o xml de resposta da SEFAZ
 else:
   print (envio[1].text)
+  print (envio[2].text)
 ```
