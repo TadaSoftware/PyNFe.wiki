@@ -135,7 +135,7 @@ else:
 Ps: Caso queira visualizar o qrcode gerado, utilize o retorno duplo do método gerar_qrcode, ex:
 
 ```python
-xml_com_qrcode = SerializacaoQrcode().gerar_qrcode(token, csc, xml,retorn_qr=True)
+xml_com_qrcode = SerializacaoQrcode().gerar_qrcode(token, csc, xml,return_qr=True)
 # xml
 xml_com_qrcode[0]
 # qrcode
