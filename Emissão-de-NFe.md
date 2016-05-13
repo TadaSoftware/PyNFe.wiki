@@ -100,7 +100,7 @@ nota_fiscal.adicionar_produto_servico(
     icms_csosn='400',
     pis_modalidade='07',
     cofins_modalidade='07',
-    valor_tributos_aprox=Decimal('21.06')
+    valor_tributos_aprox='21.06'
     )
 
 # serialização
