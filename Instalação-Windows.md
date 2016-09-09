@@ -10,7 +10,7 @@ Binários: ftp://ftp.zlatkovic.com/libxml/64bit/
 
 Código fonte: https://www.aleksey.com/xmlsec/
               
-              https://github.com/lsh123/xmlsec
+Github: https://github.com/lsh123/xmlsec
 
 
 **lxml, pyopenssl e requests**
