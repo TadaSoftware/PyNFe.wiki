@@ -9,6 +9,7 @@ Baixar todos os arquivos binários x86 ou x64 dependendo da arquitetura do Windo
 Binários: ftp://ftp.zlatkovic.com/libxml/64bit/
 
 Código fonte: https://www.aleksey.com/xmlsec/
+              https://github.com/lsh123/xmlsec
 
 
 **lxml, pyopenssl e requests**
