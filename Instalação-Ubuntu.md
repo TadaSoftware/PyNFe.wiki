@@ -1,6 +1,6 @@
 Guia para instalar o PyNFe e suas dependências no Ubuntu
 
-### Ubuntu 14.04 LTS/14.10/15.04/15.10
+### Ubuntu 16.04 LTS/14.04 LTS/14.10/15.04/15.10
 
 **pip para python 3**
 
