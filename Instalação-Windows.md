@@ -12,12 +12,20 @@ Código fonte: https://www.aleksey.com/xmlsec/
               
 Github: https://github.com/lsh123/xmlsec
 
+Instale o lxml baixando no site o arquivo .whl (Não instalar com fontes do pip)
+Baixar a mesma arquitetura do python (x86 ou x64)
+http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
+Após baixar o arquivo, instale o arquivo usando o pip.
+Ex:
+```sh
+pip install lxml‑3.7.0‑cp35‑cp35m‑win_amd64.whl
+```
 
-**lxml, pyopenssl e requests**
+** pyopenssl e requests**
 
 Digite na linha de comando/terminal:
 ```sh
-pip install lxml pyopenssl requests
+pip install pyopenssl requests
 ```
 
 **suds-jurko e pyxb** (Para NFS-e)
