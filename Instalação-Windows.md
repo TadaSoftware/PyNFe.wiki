@@ -14,7 +14,7 @@ Github: https://github.com/lsh123/xmlsec
 
 **lxml**
 
-Instale o lxml baixando no site o arquivo .whl (Não instalar com fontes do pip)
+Instale o lxml baixando no site o arquivo .whl (Não instalar com fontes do pip).
 Baixar a mesma arquitetura do python (x86 ou x64)
 http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
 
