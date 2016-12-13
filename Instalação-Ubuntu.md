@@ -24,6 +24,15 @@ sudo pip3 install suds-jurko pyxb
 ```sh
 sudo pip3 install https://github.com/leotada/PyNFe/archive/master.zip
 ```
+
+**Observações**
+No Ubuntu 16.04 eu tive problemas de dependências para instalar o openssl devido a lib cryptography.
+
+Para corrigir foi preciso instalar essas dependências:
+```sh
+sudo apt-get install build-essential libssl-dev libffi-dev python-dev
+```
+
 NOTA: é necessário possuir senha do root.
 
 [Voltar](https://github.com/leotada/PyNFe/wiki)
