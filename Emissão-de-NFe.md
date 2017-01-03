@@ -83,7 +83,7 @@ nota_fiscal = NotaFiscal(
 # Produto
 nota_fiscal.adicionar_produto_servico(
     codigo='000328',                           # id do produto
-    descricao='Produto teste',
+    descricao='NOTA FISCAL EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL',
     ncm='99999999',
     #cest='0100100',                            # NT2015/003
     cfop='5102',
