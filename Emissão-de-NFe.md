@@ -37,7 +37,7 @@ emitente = Emitente(
 
 # cliente
 cliente = Cliente(
-    razao_social='MARIANA CARVALHO SILVA',
+    razao_social='NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL',
     tipo_documento='CPF',           #CPF ou CNPJ
     email='email@email.com',
     numero_documento='12345678900', # numero do cpf ou cnpj
