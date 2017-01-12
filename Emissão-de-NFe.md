@@ -103,6 +103,11 @@ nota_fiscal.adicionar_produto_servico(
     valor_tributos_aprox='21.06'
     )
 
+# exemplo de nota fiscal referenciada (devolução/garantia)
+# nfRef = NotaFiscalReferenciada(
+#     chave_acesso='99999999999999999999999999999999999999999999')
+# nota_fiscal.notas_fiscais_referenciadas.append(nfRef)
+
 # serialização
 serializador = SerializacaoXML(_fonte_dados, homologacao=homologacao)
 nfe = serializador.exportar()
