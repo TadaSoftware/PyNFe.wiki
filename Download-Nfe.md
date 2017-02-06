@@ -15,7 +15,7 @@ senha = 'senha'
 # cnpj do destinatário da Nf-e.
 cnpj = '99999999000999' 
 # chave da Nf-e contendo 44 digitos.                                  
-chave = '9999999999999999999999999999999999999999999'     
+chave = '99999999999999999999999999999999999999999999'     
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 # informar cnpj do destinatario e chave de acesso
