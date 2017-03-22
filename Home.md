@@ -14,6 +14,8 @@
 
 [Consultar Status do Serviço](https://github.com/leotada/PyNFe/wiki/Consulta-status-do-servi%C3%A7o)
 
+[Consultar Cadastro](https://github.com/leotada/PyNFe/wiki/Consulta-Cadastro)
+
 [Consultar Nota](https://github.com/leotada/PyNFe/wiki/Consulta-Nota)
 
 [Emitir Nf-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
