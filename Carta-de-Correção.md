@@ -33,7 +33,7 @@ xml = a1.assinar(nfe_cc)
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 envio = con.evento(modelo='nfe', evento=xml)               # modelo='nfce' ou 'nfe'
 
-print (envio)
+print (envio.text)
 ```
 
 [Voltar](https://github.com/leotada/PyNFe/wiki)
