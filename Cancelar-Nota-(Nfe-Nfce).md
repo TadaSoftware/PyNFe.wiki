@@ -6,7 +6,6 @@ from pynfe.processamento.serializacao import SerializacaoXML
 from pynfe.processamento.assinatura import AssinaturaA1
 from pynfe.entidades.evento import EventoCancelarNota
 from pynfe.entidades.fonte_dados import _fonte_dados
-from pynfe.utils.flags import CODIGOS_ESTADOS
 import datetime
 
 certificado = "/home/user/certificado.pfx"
@@ -34,7 +33,7 @@ xml = a1.assinar(nfe_cancel)
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 envio = con.evento(modelo='nfce', evento=xml)               # modelo='nfce' ou 'nfe'
 
-print (envio)
+print (envio.text)
 ```
 
 [Voltar](https://github.com/leotada/PyNFe/wiki)
