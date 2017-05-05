@@ -24,7 +24,7 @@ cancelar = EventoCancelarNota(
 
 # serialização
 serializador = SerializacaoXML(_fonte_dados, homologacao=homologacao)
-nfe_cancel = serializador._serializar_evento(cancelar)
+nfe_cancel = serializador.serializar_evento(cancelar)
 
 # assinatura
 a1 = AssinaturaA1(certificado, senha)
