@@ -32,7 +32,7 @@ a1 = AssinaturaA1(certificado, senha)
 xml = a1.assinar(nfe_cancel)
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
-envio = con.cancelar(modelo='nfce', evento=xml)               # modelo='nfce' ou 'nfe'
+envio = con.evento(modelo='nfce', evento=xml)               # modelo='nfce' ou 'nfe'
 
 print (envio)
 ```
