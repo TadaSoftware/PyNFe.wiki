@@ -22,7 +22,7 @@
 
 [Emitir Nfc-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFCe)
 
-[Cancelar Notas](https://github.com/leotada/PyNFe/wiki/Cancelar-Nota-(Nfe-Nfse))
+[Cancelar Notas](https://github.com/leotada/PyNFe/wiki/Cancelar-Nota-(Nfe-Nfce))
 
 [Download Nf-e](https://github.com/leotada/PyNFe/wiki/Download-Nfe)
 
