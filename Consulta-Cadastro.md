@@ -9,7 +9,7 @@ uf = 'pr'
 homologacao = True
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
-xml = con.consultar_cadastro('nfe','99999999999999')     # modelo = nfe ou nfce, cnpj(somente números)
+xml = con.consulta_cadastro('nfe','99999999999999')     # modelo = nfe ou nfce, cnpj(somente números)
 print (xml.text)
 ```
 
