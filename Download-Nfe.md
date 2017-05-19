@@ -1,7 +1,8 @@
 Exemplo de código para Download de Nf-e por parte do destinatário na nota.
 
 Informações: [NT2012/002](http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=bUBJ/PmtKQo=)
-             Manual_de_Orientacao_Contribuinte_v_6.00 Web Service – NfeDownloadNF
+             
+Manual_de_Orientacao_Contribuinte_v_6.00 Web Service – NfeDownloadNF
 
 ```python
 from pynfe.processamento.comunicacao import ComunicacaoSefaz
