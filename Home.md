@@ -26,6 +26,8 @@
 
 [Carta de Correção](https://github.com/leotada/PyNFe/wiki/Carta-de-Corre%C3%A7%C3%A3o)
 
+[Inutilizar Notas](https://github.com/leotada/PyNFe/wiki/Inutilizar-Numera%C3%A7%C3%A3o-Notas)
+
 [Download Nf-e](https://github.com/leotada/PyNFe/wiki/Download-Nfe)
 
 ## Nfs-e
