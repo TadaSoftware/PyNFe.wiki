@@ -3,13 +3,14 @@ Exemplo de evento manifestação de destinatário.
 Este serviço permite que o destinatário da Nota Fiscal eletrônica confirme a sua participação
 na operação acobertada pela Nota Fiscal eletrônica emitida para o seu CNPJ, através do
 envio da mensagem de:
- Confirmação da Operação – confirmando a ocorrência da operação e o recebimento da
+
+- Confirmação da Operação – confirmando a ocorrência da operação e o recebimento da
 mercadoria (para as operações com circulação de mercadoria);
- Desconhecimento da Operação – declarando o desconhecimento da operação;
- Operação Não Realizada – declarando que a operação não foi realizada (com recusa do
+- Desconhecimento da Operação – declarando o desconhecimento da operação;
+- Operação Não Realizada – declarando que a operação não foi realizada (com recusa do
 Recebimento da mercadoria e outros) e a justificativa do porquê a operação não se
 realizou;
- Ciência da Emissão (ou Ciência da Operação) – declarando ter ciência da operação
+- Ciência da Emissão (ou Ciência da Operação) – declarando ter ciência da operação
 destinada ao CNPJ, mas ainda não possuir elementos suficientes para apresentar uma
 manifestação conclusiva, como as acima citadas. Este evento era chamado de Ciência da
 Operação.
