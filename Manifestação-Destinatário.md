@@ -14,6 +14,7 @@ realizou;
 destinada ao CNPJ, mas ainda não possuir elementos suficientes para apresentar uma
 manifestação conclusiva, como as acima citadas. Este evento era chamado de Ciência da
 Operação.
+
 O autor do evento é o destinatário da NF-e.
 
 ```python
