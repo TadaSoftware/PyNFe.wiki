@@ -28,6 +28,8 @@
 
 [Inutilizar Notas](https://github.com/leotada/PyNFe/wiki/Inutilizar-Numera%C3%A7%C3%A3o-Notas)
 
+[Manifestação Destinatário](https://github.com/leotada/PyNFe/wiki/Manifesta%C3%A7%C3%A3o-Destinat%C3%A1rio)
+
 [Download Nf-e](https://github.com/leotada/PyNFe/wiki/Download-Nfe)
 
 ## Nfs-e
