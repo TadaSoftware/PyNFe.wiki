@@ -141,3 +141,5 @@ xml_com_qrcode[0]
 # qrcode
 xml_com_qrcode[1]
 ```
+
+[Voltar](https://github.com/leotada/PyNFe/wiki)
