@@ -95,6 +95,8 @@ nota_fiscal.adicionar_produto_servico(
     quantidade_tributavel=Decimal('12'),
     valor_unitario_tributavel=Decimal('9.75'),
     ind_total=1,
+    # numero_pedido='12345',                   # xPed
+    # numero_item='12345328',                  # nItemPed
     icms_modalidade='102',
     icms_origem=0,
     icms_csosn='400',
