@@ -10,7 +10,7 @@ homologacao = True
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 envio = con.consulta_nota('nfe', '99999999999999999999999999999999999999999999') # nfe ou nfce
-print (envio.text)
+print (envio.text) # SEFAZ SP utilizar envio.content
 ```
 
 Caso necessitar retirar apenas o conteúdo da tag <protNFe> (para montar o <nfeProc>)
