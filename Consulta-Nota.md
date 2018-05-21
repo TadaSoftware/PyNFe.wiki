@@ -13,4 +13,17 @@ envio = con.consulta_nota('nfe', '99999999999999999999999999999999999999999999')
 print (envio.text)
 ```
 
+Caso necessitar retirar apenas o conteúdo da tag <protNFe> (para montar o <nfeProc>)
+
+```python
+from lxml import etree
+ns = {'ns': 'http://www.portalfiscal.inf.br/nfe'}
+prot = etree.fromstring(envio.text) # SEFAZ SP utilizar envio.content
+status = prot[0][0].xpath('ns:retConsSitNFe/ns:cStat', namespaces=ns)[0].text
+if status == '100':
+  prot_nfe = prot[0][0].xpath('ns:retConsSitNFe/ns:protNFe', namespaces=ns)[0]
+  xml = etree.tostring(prot_nfe, encoding='unicode')
+  print(xml)
+```
+
 [Voltar](https://github.com/leotada/PyNFe/wiki)
