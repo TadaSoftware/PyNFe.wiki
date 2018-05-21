@@ -13,7 +13,7 @@ envio = con.consulta_nota('nfe', '99999999999999999999999999999999999999999999')
 print (envio.text) # SEFAZ SP utilizar envio.content
 ```
 
-Caso necessitar retirar apenas o conteúdo da tag <protNFe> (para montar o <nfeProc>)
+Retirar apenas o conteúdo da tag <protNFe> (para montar o <nfeProc>) após a consulta.
 
 ```python
 from lxml import etree
