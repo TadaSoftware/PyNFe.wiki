@@ -122,12 +122,19 @@ xml = a1.assinar(nfe)
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 envio = con.autorizacao(modelo='nfe', nota_fiscal=xml)
 
-# em caso de sucesso o retorno será o xml autorizado 
+# em caso de sucesso o retorno será o xml autorizado
+# Ps: no modo sincrono, o retorno será o xml completo (<nfeProc> = <NFe> + <protNFe>)
+# no modo async é preciso montar o nfeProc, juntando o retorno com a NFe  
+from lxml import etree
 if envio[0] == 0:
-  print (envio[1].text)
-# em caso de erro o retorno será o xml de resposta da SEFAZ
+  print('Sucesso!')
+  print(etree.tostring(envio[1], encoding="unicode").replace('\n','').replace('ns0:',''))
+# em caso de erro o retorno será o xml de resposta da SEFAZ + NF-e enviada
 else:
-  print (envio[1].text)
+  print('Erro:')
+  print(envio[1].text) # resposta
+  print('Nota:')
+  print(etree.tostring(envio[2], encoding="unicode")) # nfe
 ```
 
 [Voltar](https://github.com/leotada/PyNFe/wiki)
