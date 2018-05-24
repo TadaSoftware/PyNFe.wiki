@@ -75,7 +75,7 @@ nota_fiscal = NotaFiscal(
    indicador_presencial=1,
    finalidade_emissao='1',    # 1=NF-e normal;2=NF-e complementar;3=NF-e de ajuste;4=Devolução de mercadoria.
    processo_emissao='0',      #0=Emissão de NF-e com aplicativo do contribuinte;
-   transporte_modalidade_frete=1,
+   transporte_modalidade_frete=9, # 9=Sem Ocorrência de Transporte.
    informacoes_adicionais_interesse_fisco='Mensagem complementar',
    totais_tributos_aproximado=Decimal('21.06'),
 )
