@@ -57,7 +57,7 @@ cliente = Cliente(
 nota_fiscal = NotaFiscal(
    emitente=emitente,
    cliente=cliente,
-   uf='PR',
+   uf=uf.upper(),
    natureza_operacao='VENDA', # venda, compra, transferência, devolução, etc
    forma_pagamento=0,         # 0=Pagamento à vista; 1=Pagamento a prazo; 2=Outros.
    tipo_pagamento=1,
