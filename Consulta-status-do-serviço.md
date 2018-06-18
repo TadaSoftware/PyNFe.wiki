@@ -13,7 +13,9 @@ con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 xml = con.status_servico('nfe')     # nfe ou nfce
 print (xml.text)
 
+# exemplo de leitura da resposta
 ns = {'ns': NAMESPACE_NFE }
+# algumas uf podem ser xml.text ou xml.content
 resposta = etree.fromstring(xml.content)[0][0]
 
 status = resposta.xpath('ns:retConsStatServ/ns:cStat',namespaces=ns)[0].text
