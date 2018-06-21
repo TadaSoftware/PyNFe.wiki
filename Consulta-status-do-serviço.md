@@ -2,6 +2,7 @@ Exemplo de como consultar o status do serviço, NFe ou NFCe.
 
 ```python
 from pynfe.processamento.comunicacao import ComunicacaoSefaz
+from pynfe.utils.flags import NAMESPACE_NFE
 from lxml import etree
 
 certificado = "/home/user/certificado.pfx"
