@@ -87,6 +87,8 @@ nota_fiscal.adicionar_produto_servico(
     ncm='99999999',
     cfop='5102',
     unidade_comercial='UN',
+    ean='SEM GTIN',
+    ean_tributavel='SEM GTIN',
     quantidade_comercial=Decimal('12'),        # 12 unidades
     valor_unitario_comercial=Decimal('9.75'),  # preço unitário
     valor_total_bruto=Decimal('117.00'),       # preço total
