@@ -12,7 +12,7 @@ CNPJ = 'CPNJ_DA_EMPRESA'
 CHAVE = 'CHAVE_DA_NOTA_DA_CONSULTA'
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
-xml = con.consulta_distribuicao(cnpj=CNPJ,chave=CHAVE)
+xml = con.consulta_distribuicao(CNPJ, CHAVE)
 ```
 
 Descompactar o conteúdo zipado.
