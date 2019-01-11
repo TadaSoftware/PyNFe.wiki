@@ -30,7 +30,7 @@
 
 [Manifestação Destinatário](https://github.com/leotada/PyNFe/wiki/Manifesta%C3%A7%C3%A3o-Destinat%C3%A1rio)
 
-[Consultar Distribuição DF-e](##)
+[Consultar Distribuição DF-e](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Distribui%C3%A7%C3%A3o)
 
 ## Nfs-e
 
