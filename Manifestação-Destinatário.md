@@ -31,7 +31,7 @@ uf = 'pr'
 homologacao = True
 
 manif_dest = EventoManifestacaoDest(
-	cnpj='99999999000199',                                # cnpj do emissor
+	cnpj='99999999000199',                                # cnpj do destinatário
 	chave='99999999999999999999999999999999999999999999', # chave de acesso da nota
 	data_emissao=datetime.datetime.now(),
 	uf=uf,
