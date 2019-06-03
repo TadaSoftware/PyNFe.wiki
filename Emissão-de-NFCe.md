@@ -104,6 +104,14 @@ nota_fiscal.adicionar_produto_servico(
     valor_tributos_aprox=Decimal('21.06')
     )
 
+# responsável técnico
+nota_fiscal.adicionar_responsavel_tecnico(
+    cnpj='99999999000199',
+    contato='TadaSoftware',
+    email='tadasoftware@gmail.com',
+    fone='11912341234'
+  )
+
 # serialização
 serializador = SerializacaoXML(_fonte_dados, homologacao=homologacao)
 nfce = serializador.exportar()
