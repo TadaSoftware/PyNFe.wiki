@@ -17,8 +17,9 @@ Retirar apenas o conteúdo da tag <protNFe> (para montar o <nfeProc>) após a co
 
 ```python
 from lxml import etree
+from pynfe.utils.flags import NAMESPACE_NFE
 
-ns = {'ns': 'http://www.portalfiscal.inf.br/nfe'}
+ns = {'ns':NAMESPACE_NFE}
 prot = etree.fromstring(envio.text) # SEFAZ SP utilizar envio.content
 status = prot[0][0].xpath('ns:retConsSitNFe/ns:cStat', namespaces=ns)[0].text
 if status == '100':
