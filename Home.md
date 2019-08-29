@@ -18,6 +18,8 @@
 
 [Consultar Nota](https://github.com/leotada/PyNFe/wiki/Consulta-Nota)
 
+[Consultar Protocolo](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Recibo)
+
 [Emitir Nf-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
 
 [Emitir Nfc-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFCe)
