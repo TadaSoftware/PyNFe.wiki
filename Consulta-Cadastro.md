@@ -6,6 +6,7 @@ from pynfe.processamento.comunicacao import ComunicacaoSefaz
 certificado = "/home/user/certificado.pfx"
 senha = 'senha'
 uf = 'pr'
+# Algumas UF's não possuem homologação para este serviço
 homologacao = True
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
