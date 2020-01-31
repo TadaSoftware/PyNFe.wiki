@@ -27,4 +27,10 @@ print(status)
 print(motivo)
 ```
 
+Em algumas UFs o formato do xml de resposta pode variar, para ver a resposta tente:
+```python
+print(xml.content)
+```
+
+
 [Voltar](https://github.com/leotada/PyNFe/wiki)
