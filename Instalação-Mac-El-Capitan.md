@@ -22,7 +22,7 @@ sudo pip3 install suds-jurko pyxb
 ```
 **PyNFe**
 ```sh
-sudo pip3 install https://github.com/leotada/PyNFe/archive/master.zip
+sudo pip3 install https://github.com/TadaSoftware/PyNFe/archive/master.zip
 ```
 
-[Voltar](https://github.com/leotada/PyNFe/wiki)
+[Voltar](https://github.com/TadaSoftware/PyNFe/wiki)
