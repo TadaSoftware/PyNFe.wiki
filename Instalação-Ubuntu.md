@@ -35,4 +35,4 @@ sudo apt-get install build-essential libssl-dev libffi-dev python-dev
 
 NOTA: é necessário possuir senha do root.
 
-[Voltar](https://github.com/leotada/PyNFe/wiki)
+[Voltar](https://github.com/TadaSoftware/PyNFe/wiki)
