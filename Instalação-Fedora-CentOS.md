@@ -27,4 +27,4 @@ sudo pip3 install https://github.com/TadaSoftware/PyNFe/archive/master.zip
 ```
 NOTA: é necessário possuir senha do root.
 
-[Voltar](https://github.com/leotada/PyNFe/wiki)
+[Voltar](https://github.com/TadaSoftware/PyNFe/wiki)
