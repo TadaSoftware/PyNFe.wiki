@@ -8,7 +8,7 @@ A Distribuição de DF-e suporta três tipos de consultas:
 
 Observações: 
 * Se o retorno do status (tag cStat) for 138 quer dizer que existe mais documentos após a última consulta, portanto, grave o número do último NSU localizado e re-faça a consulta.
-* Se o retorno do status (tag cStat) for 137 quer dizer que existe mais documentos após o último NSU consultado.
+* Se o retorno do status (tag cStat) for 137 quer dizer que não existe novos documentos após o último NSU consultado.
 
 ```python
 from pynfe.processamento.comunicacao import ComunicacaoSefaz
