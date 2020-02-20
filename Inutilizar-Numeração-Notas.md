@@ -14,9 +14,14 @@ envio = con.inutilizacao(
     cnpj='99999999000199',                       # cnpj do emitente
     numero_inicial=1,                            # Número da NF-e inicial a ser inutilizada
     numero_final=2,                              # Número da NF-e final a ser inutilizada
-    justificativa='Informar a justificativa')    # Informar a justificativa do pedido de inutilização (min 15 max 255)
+    justificativa='Informar a justificativa',    # Informar a justificativa do pedido de inutilização (min 15 max 255)
+    ano=2020,                                    # Informação facultativa
+    serie='001')                                 # Informação facultativa
 
-print (envio.text)
+print(envio.text)
 ```
+
+Obs: Emissores CPF ainda não podem enviar este tipo de evento.
+
 
 [Voltar](https://github.com/leotada/PyNFe/wiki)
