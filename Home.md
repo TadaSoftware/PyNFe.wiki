@@ -10,7 +10,7 @@
 
 [Mac El Capitan](https://github.com/leotada/PyNFe/wiki/Instala%C3%A7%C3%A3o-Mac-El-Capitan)
 
-## Nf-e/Nfc-e
+## NF-e/NFC-e
 
 [Consultar Status do Serviço](https://github.com/leotada/PyNFe/wiki/Consulta-status-do-servi%C3%A7o)
 
@@ -20,9 +20,9 @@
 
 [Consultar Protocolo](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Recibo)
 
-[Emitir Nf-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
+[Emitir NF-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFe)
 
-[Emitir Nfc-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFCe)
+[Emitir NFC-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFCe)
 
 [Cancelar Notas](https://github.com/leotada/PyNFe/wiki/Cancelar-Nota-(Nfe-Nfce))
 
@@ -36,12 +36,12 @@
 
 ## Nfs-e
 
-[Consultar Nfs-e](https://github.com/leotada/PyNFe/wiki/Consulta-NFSe-Ginfes)
+[Consultar NFS-e](https://github.com/leotada/PyNFe/wiki/Consulta-NFSe-Ginfes)
 
 [Consultar Rps](https://github.com/leotada/PyNFe/wiki/Consultar-Rps)
 
 [Consultar Lote](https://github.com/leotada/PyNFe/wiki/Consultar-Lote-NFSe-Ginfes)
 
-[Emitir Nfs-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFSe-(lote-Ginfes))
+[Emitir NFS-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFSe-(lote-Ginfes))
 
-[Cancelar Nfs-e](https://github.com/leotada/PyNFe/wiki/Cancelar-NFSe-Ginfes)
+[Cancelar NFS-e](https://github.com/leotada/PyNFe/wiki/Cancelar-NFSe-Ginfes)
