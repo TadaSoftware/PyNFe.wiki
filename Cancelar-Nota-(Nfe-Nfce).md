@@ -14,7 +14,7 @@ uf = 'pr'
 homologacao = True
 
 cancelar = EventoCancelarNota(
-	cnpj='99999999000199',                                # cnpj do emissor
+	cnpj='99999999000199',                                # cpf ou cnpj do emissor
 	chave='99999999999999999999999999999999999999999999', # chave de acesso da nota
 	data_emissao=datetime.datetime.now(),
 	uf=uf,
@@ -33,7 +33,7 @@ xml = a1.assinar(nfe_cancel)
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 envio = con.evento(modelo='nfce', evento=xml)               # modelo='nfce' ou 'nfe'
 
-print (envio.text)
+print(envio.text)
 ```
 
 [Voltar](https://github.com/leotada/PyNFe/wiki)
