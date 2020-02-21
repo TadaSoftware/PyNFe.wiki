@@ -26,6 +26,9 @@ con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 xml = con.consulta_distribuicao(cnpj=CNPJ, chave=CHAVE, nsu=ULT_NSU)
 ```
 
+* [Exemplo de como baixar todas as notas de fornecedores](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Distribuicao-1)
+
+
 ### Exemplo do Tipo 2 para consulta de um NSU específico:
 
 ```python
