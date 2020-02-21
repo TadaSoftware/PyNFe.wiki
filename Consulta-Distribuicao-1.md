@@ -1,0 +1,77 @@
+Consulta distribuição de DF-e retornando uma lista de todos os XMLs do fornecedor:
+
+```python
+from pynfe.processamento.comunicacao import ComunicacaoSefaz
+from pynfe.utils.descompactar import DescompactaGzip
+from pynfe.utils.flags import NAMESPACE_NFE
+from lxml import etree
+
+
+certificado = "/home/user/certificado.pfx"
+senha = 'senha'
+uf = 'uf'
+homologacao = True
+CPFCNPJ = ''
+NSU = 0
+CHAVE = ''
+
+con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
+ultNSU = 0
+maxNSU = 0
+cStat = 0
+
+while True:
+    xml = con.consulta_distribuicao(cnpj=CPFCNPJ, chave=CHAVE, nsu=NSU)
+    NSU = str(NSU).zfill(15)
+    print(f'Nova consulta a partir do NSU: {NSU}')
+
+    with open(f'./xml/consulta_distrib_gzip-{NSU}.xml', 'w+') as f:
+        f.write(xml.text)
+
+    #resposta = etree.fromstring(xml.content)
+    #print(resposta)
+    resposta = etree.parse(f'./xml/consulta_distrib_gzip-{NSU}.xml')
+    ns = {'ns': NAMESPACE_NFE}
+    
+    contador_resposta = len(resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip', namespaces=ns))
+    print(f'Quantidade de NSUs na consulta atual: {contador_resposta}')
+    
+    cStat = resposta.xpath('//ns:retDistDFeInt/ns:cStat', namespaces=ns)[0].text
+    print(f'cStat: {cStat}')
+    
+    xMotivo = resposta.xpath('//ns:retDistDFeInt/ns:xMotivo', namespaces=ns)[0].text
+    print(f'xMotivo: {xMotivo}')    
+    
+    maxNSU = resposta.xpath('//ns:retDistDFeInt/ns:maxNSU', namespaces=ns)[0].text
+    print(f'maxNSU: {maxNSU}')
+    
+    # 137=nao tem mais arquivos e 138=existem mais arquivos para baixar
+    if (cStat == '138'):
+        for contador_xml in range(contador_resposta):
+            tipo_schema = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip/@schema', namespaces=ns)[contador_xml]
+            numero_nsu = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip/@NSU', namespaces=ns)[contador_xml]
+            
+            #nfe = 'procNFe_v4.00.xsd'
+            #evento = 'procEventoNFe_v1.00.xsd'
+            #resumo = 'resNFe_v1.01.xsd'
+            if (tipo_schema == 'procNFe_v4.00.xsd'): 
+                zip_resposta = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip', namespaces=ns)[contador_xml].text
+                
+                descompactar_resposta = DescompactaGzip.descompacta(zip_resposta)
+                texto_descompactado = etree.tostring(descompactar_resposta).decode('utf-8')
+                
+                with open(f'./xml/consulta_distrib-nsu-{NSU}-contador-{contador_xml}.xml', 'w+', encoding='UTF-8') as f:
+                    f.write(texto_descompactado)
+            
+        NSU = resposta.xpath('//ns:retDistDFeInt/ns:ultNSU', namespaces=ns)[0].text
+        print(f'NSU: {NSU}')
+        
+    elif (cStat == '137'):
+        print(f'Não há mais documentos a pesquisar')
+        break
+    else:
+        print(f'Falha')
+        break
+```
+
+[Voltar](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Distribuição)
