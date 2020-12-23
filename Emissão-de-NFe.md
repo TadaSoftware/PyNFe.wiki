@@ -120,6 +120,11 @@ nota_fiscal.adicionar_responsavel_tecnico(
 #     chave_acesso='99999999999999999999999999999999999999999999')
 # nota_fiscal.notas_fiscais_referenciadas.append(nfRef)
 
+# exemplo de grupo de pessoas autorizadas a baixar xml
+# autxml_lista = ['99999999000199', '00000000040']
+# for index, item in enumerate(autxml_lista, 1):
+    nota_fiscal.adicionar_autorizados_baixar_xml(CPFCNPJ=item)
+
 # serialização
 serializador = SerializacaoXML(_fonte_dados, homologacao=homologacao)
 nfe = serializador.exportar()
