@@ -34,7 +34,19 @@
 
 [Consultar Distribuição DF-e](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Distribui%C3%A7%C3%A3o)
 
-## Nfs-e
+## MDF-e
+
+[Configurações e informações gerais](https://github.com/TadaSoftware/PyNFe/pull/79)
+
+[Consultar Status do Serviço](#)
+
+[Consultar MDF-e pela chave](#)
+
+[Consultar Recibo](#)
+
+[Eventos](#)
+
+## NFS-e
 
 [Consultar NFS-e](https://github.com/leotada/PyNFe/wiki/Consulta-NFSe-Ginfes)
 
@@ -46,14 +58,3 @@
 
 [Cancelar NFS-e](https://github.com/leotada/PyNFe/wiki/Cancelar-NFSe-Ginfes)
 
-## Mdf-e
-
-[Configurações e informações gerais](https://github.com/TadaSoftware/PyNFe/pull/79)
-
-[Consultar Status do Serviço](#)
-
-[Consultar MDF-e pela chave](#)
-
-[Consultar Recibo](#)
-
-[Eventos](#)
