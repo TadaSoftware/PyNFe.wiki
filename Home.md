@@ -38,7 +38,7 @@
 
 [Configurações e informações gerais](https://github.com/TadaSoftware/PyNFe/pull/79)
 
-[Consultar Status do Serviço](#)
+[Consultar Status do Serviço](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Status-MDF-e)
 
 [Consultar MDF-e pela chave](#)
 
