@@ -49,7 +49,11 @@
 ## Mdf-e
 
 [Configurações e informações gerais](https://github.com/TadaSoftware/PyNFe/pull/79)
+
 [Consultar Status do Serviço](#)
+
 [Consultar MDF-e pela chave](#)
+
 [Consultar Recibo](#)
+
 [Eventos](#)
