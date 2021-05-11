@@ -45,3 +45,11 @@
 [Emitir NFS-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFSe-(lote-Ginfes))
 
 [Cancelar NFS-e](https://github.com/leotada/PyNFe/wiki/Cancelar-NFSe-Ginfes)
+
+## Mdf-e
+
+[Configurações e informações gerais](https://github.com/TadaSoftware/PyNFe/pull/79)
+[Consultar Status do Serviço](#)
+[Consultar MDF-e pela chave](#)
+[Consultar Recibo](#)
+[Eventos](#)
