@@ -42,9 +42,11 @@
 
 [Consultar MDF-e pela chave](#)
 
+[Emissão de MDF-e](https://github.com/TadaSoftware/PyNFe/wiki/Emissão-MDF-e)
+
 [Consultar Recibo](#)
 
-[Eventos](#)
+[Eventos](https://github.com/TadaSoftware/PyNFe/wiki/Eventos-MDF-e)
 
 ## NFS-e
 
