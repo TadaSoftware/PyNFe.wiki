@@ -42,11 +42,11 @@
 
 [Consultar MDF-e pela chave de acesso](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Chave-Acesso-MDF-e)
 
-[Consultar MDF-es não encerrados](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-manifestos-nao-encerrados)
+[Consultar MDF-es não encerrados](https://github.com/TadaSoftware/PyNFe/wiki/Consultar-MDF-es-n%C3%A3o-Encerrados)
 
 [Emissão de MDF-e](https://github.com/TadaSoftware/PyNFe/wiki/Emissão-MDF-e)
 
-[Consultar Recibo](#)
+[Consultar Recibo](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Recibo-MDF-e)
 
 [Eventos](https://github.com/TadaSoftware/PyNFe/wiki/Eventos-MDF-e)
 
