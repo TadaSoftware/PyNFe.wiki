@@ -1,6 +1,7 @@
 Exemplo de como consultar os MDF-es não encerrados para o CNPJ/CPF.
 
 O encerramento de um MDF-e é obrigatório após a finalização a viagem.
+
 Caso não houver encerramento, o mesmo veículo (placa) e trajeto (UF inicial e final) não poderá emitir novo MDF-e.
 
 
