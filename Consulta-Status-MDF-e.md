@@ -32,4 +32,4 @@ mdfe_status = mdfe.status_servico()
 print(mdfe_status.text)
 ```
 
-[Voltar](https://github.com/leotada/PyNFe/wiki)
+[Voltar](https://github.com/TadaSoftware/PyNFe/wiki)
