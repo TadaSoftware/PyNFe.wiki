@@ -271,3 +271,5 @@ else:
     print(envio[1].text)
     xml = etree.tostring(envio[2], encoding="unicode")
 ```
+
+[Voltar](https://github.com/TadaSoftware/PyNFe/wiki)
