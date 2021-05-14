@@ -40,7 +40,7 @@
 
 [Consultar Status do Serviço](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Status-MDF-e)
 
-[Consultar MDF-e pela chave](#)
+[Consultar MDF-e pela chave de acesso](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Chave-Acesso-MDF-e)
 
 [Emissão de MDF-e](https://github.com/TadaSoftware/PyNFe/wiki/Emissão-MDF-e)
 
