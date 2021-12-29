@@ -34,6 +34,8 @@
 
 [Consultar Distribuição DF-e](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Distribui%C3%A7%C3%A3o)
 
+[Emissão de NFe em Contingência](https://github.com/TadaSoftware/PyNFe/wiki/Emiss%C3%A3o-de-nota-fiscal-em-conting%C3%AAncia)
+
 ## MDF-e
 
 [Configurações e informações gerais](https://github.com/TadaSoftware/PyNFe/pull/79)
