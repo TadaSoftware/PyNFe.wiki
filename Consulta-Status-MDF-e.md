@@ -1,7 +1,7 @@
 Exemplo de como consultar o status do serviço MDF-e.
 
 ```python
-from pynfe.processamento.mdfe import ComunicacaoMDFe
+from pynfe.processamento import ComunicacaoMDFe
 from pynfe.processamento.serializacao import SerializacaoXML
 from pynfe.processamento.assinatura import AssinaturaA1
 from pynfe.entidades.evento import (
