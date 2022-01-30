@@ -1,7 +1,7 @@
 Exemplo de como consultar o MDF-e pela chave de acesso
 
 ```python
-from pynfe.processamento.mdfe import ComunicacaoMDFe
+from pynfe.processamento import ComunicacaoMDFe
 
 # configurações gerais
 certificado = ""
