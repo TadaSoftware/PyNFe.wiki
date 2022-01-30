@@ -2,7 +2,7 @@ Exemplos de como gerar e transmitir o XML do MDF-e
 
 
 ```python
-from pynfe.processamento.mdfe import ComunicacaoMDFe
+from pynfe.processamento import ComunicacaoMDFe
 from pynfe.processamento.serializacao import (
     SerializacaoMDFe,
     SerializacaoQrcodeMDFe
