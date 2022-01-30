@@ -1,7 +1,7 @@
 Exemplo de como enviar eventos do MDF-e.
 
 ```python
-from pynfe.processamento.mdfe import ComunicacaoMDFe
+from pynfe.processamento import ComunicacaoMDFe
 from pynfe.processamento.serializacao import SerializacaoXML
 from pynfe.processamento.assinatura import AssinaturaA1
 from pynfe.entidades.evento import (
@@ -87,8 +87,8 @@ inclusao_condutor = EventoInclusaoCondutor(
     chave=chave,  # chave de acesso do MDFe
     data_emissao=datetime.datetime.now(),
     uf=uf,
-    nome_motorista='Leonardo Gregianin',
-    cpf_motorista='00087355140'
+    nome_motorista='Teste',
+    cpf_motorista='00087355150'
 )
 
 # serialização
