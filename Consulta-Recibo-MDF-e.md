@@ -1,7 +1,7 @@
 Exemplo de como consultar o recibo de transmissão do MDF-e.
 
 ```python
-from pynfe.processamento.mdfe import ComunicacaoMDFe
+from pynfe.processamento import ComunicacaoMDFe
 
 
 # configurações gerais
