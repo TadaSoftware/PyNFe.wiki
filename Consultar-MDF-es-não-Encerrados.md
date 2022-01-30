@@ -6,7 +6,7 @@ Caso não houver encerramento, o mesmo veículo (placa) e trajeto (UF inicial e 
 
 
 ```python
-from pynfe.processamento.mdfe import ComunicacaoMDFe
+from pynfe.processamento import ComunicacaoMDFe
 
 
 # configurações gerais
