@@ -64,3 +64,6 @@
 
 [Cancelar NFS-e](https://github.com/leotada/PyNFe/wiki/Cancelar-NFSe-Ginfes)
 
+## Quem utiliza PyNFe
+
+[Empresas e projetos que utilizam PyNFe](https://github.com/TadaSoftware/PyNFe/wiki/Quem-utiliza-PyNFe)
