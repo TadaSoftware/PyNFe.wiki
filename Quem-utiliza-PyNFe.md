@@ -1,0 +1,10 @@
+Lista de empresas/projetos que utilizam PyNFe:
+
+* Tada Software (https://github.com/TadaSoftware)
+* Secretaria de Estado da Fazenda de Santa Catarina e Instituto Federal de Santa Catarina (https://ifsc-lased.github.io/daf) ([Código-fonte](https://github.com/ifsc-lased/composicao-paf-sef))
+* Skillsoft (https://github.com/Skillsoft-Sistemas)
+* Cloudpark (https://github.com/cloudpark)
+* Lucro Rural (https://lucrorural.com.br)
+* Nota Fiscal Rural (https://notafiscalrural.com.br)
+* 
+* **(Inclua sua empresa nessa lista)**
