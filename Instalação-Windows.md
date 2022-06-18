@@ -38,7 +38,7 @@ pip install suds-jurko pyxb
 
 **PyNFe**
 ```sh
-pip install https://github.com/TadaSoftware/PyNFe/archive/master.zip
+pip install pynfe
 ```
 NOTA: é necessário possuir permissão de administrador no console.
 
