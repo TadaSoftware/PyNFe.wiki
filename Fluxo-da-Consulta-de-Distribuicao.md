@@ -69,6 +69,9 @@ while True:
                 resposta_descompactado = DescompactaGzip.descompacta(zip_resposta)
                 xml_completo = etree.tostring(resposta_descompactado).decode('utf-8')
 
+                # Ler o resumo
+                xml = etree.tostring(xml_completo).decode('utf-8')
+                chave_acesso_nfe = xml.xpath('//ns:resNFe/ns:chNFe', namespaces=ns)[0].text
                 # Gerar ciência da operação
 
         NSU = resposta.xpath('//ns:retDistDFeInt/ns:ultNSU', namespaces=ns)[0].text
