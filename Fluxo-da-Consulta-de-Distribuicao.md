@@ -63,6 +63,14 @@ while True:
                 with open(f'./xml/consulta_distrib-nsu-{NSU}-contador-{contador_xml}.xml', 'w+', encoding='UTF-8') as f:
                     f.write(texto_descompactado)
             
+            # baixar o resumo e realizar a manifestacao do destinatario
+            elif (tipo_schema == 'resNFe_v1.01.xsd'):
+                zip_resposta = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip', namespaces=self.ns)[contador_xml].text
+                resposta_descompactado = DescompactaGzip.descompacta(zip_resposta)
+                xml_completo = etree.tostring(resposta_descompactado).decode('utf-8')
+
+                # Gerar ciência da operação
+
         NSU = resposta.xpath('//ns:retDistDFeInt/ns:ultNSU', namespaces=ns)[0].text
         print(f'NSU: {NSU}')
         
