@@ -65,7 +65,7 @@ while True:
             
             # baixar o resumo e realizar a manifestacao do destinatario
             elif (tipo_schema == 'resNFe_v1.01.xsd'):
-                zip_resposta = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip', namespaces=self.ns)[contador_xml].text
+                zip_resposta = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip', namespaces=ns)[contador_xml].text
                 resposta_descompactado = DescompactaGzip.descompacta(zip_resposta)
                 xml_completo = etree.tostring(resposta_descompactado).decode('utf-8')
 
