@@ -66,13 +66,15 @@ while True:
             # baixar o resumo e realizar a manifestacao do destinatario
             elif (tipo_schema == 'resNFe_v1.01.xsd'):
                 zip_resposta = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip', namespaces=ns)[contador_xml].text
-                resposta_descompactado = DescompactaGzip.descompacta(zip_resposta)
-                xml_completo = etree.tostring(resposta_descompactado).decode('utf-8')
 
-                # Ler o resumo
-                xml = etree.tostring(xml_completo).decode('utf-8')
-                chave_acesso_nfe = xml.xpath('//ns:resNFe/ns:chNFe', namespaces=ns)[0].text
+                # XML completo do resumo
+                resposta_descompactado = DescompactaGzip.descompacta(zip_resposta)
+
+                # Ler chave de acesso do resumo
+                chave_acesso_nfe = resposta_descompactado.xpath('//ns:resNFe/ns:chNFe', namespaces=ns)[0].text
+
                 # Gerar ciência da operação
+                # https://github.com/TadaSoftware/PyNFe/wiki/Manifesta%C3%A7%C3%A3o-Destinat%C3%A1rio
 
         NSU = resposta.xpath('//ns:retDistDFeInt/ns:ultNSU', namespaces=ns)[0].text
         print(f'NSU: {NSU}')
