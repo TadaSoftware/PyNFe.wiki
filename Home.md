@@ -64,7 +64,7 @@
 
 [Cancelar NFS-e](https://github.com/leotada/PyNFe/wiki/Cancelar-NFSe-Ginfes)
 
-## CTe
+## CT-e
 
 [Fluxo da Consulta de Distribuição por NSU](https://github.com/TadaSoftware/PyNFe/wiki/Fluxo-da-Consulta-de-Distribuicao-CTe)
 
