@@ -34,7 +34,7 @@
 
 [Consultar Distribuição DF-e](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Distribui%C3%A7%C3%A3o)
 
-[Fluxo da Consulta de Distribuição](https://github.com/TadaSoftware/PyNFe/wiki/Fluxo-da-Consulta-de-Distribuicao)
+[Fluxo da Consulta de Distribuição por NSU](https://github.com/TadaSoftware/PyNFe/wiki/Fluxo-da-Consulta-de-Distribuicao)
 
 [Emissão de NFe em Contingência](https://github.com/TadaSoftware/PyNFe/wiki/Emiss%C3%A3o-de-nota-fiscal-em-conting%C3%AAncia)
 
@@ -63,6 +63,10 @@
 [Emitir NFS-e](https://github.com/leotada/PyNFe/wiki/Emiss%C3%A3o-de-NFSe-(lote-Ginfes))
 
 [Cancelar NFS-e](https://github.com/leotada/PyNFe/wiki/Cancelar-NFSe-Ginfes)
+
+## CTe
+
+[Fluxo da Consulta de Distribuição por NSU](https://github.com/TadaSoftware/PyNFe/wiki/Fluxo-da-Consulta-de-Distribuicao-CTe)
 
 ## Quem utiliza PyNFe
 
