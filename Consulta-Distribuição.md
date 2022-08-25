@@ -23,7 +23,7 @@ CHAVE = '' # deixar a chave de acesso vazia
 ULT_NSU = 0
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
-xml = con.consulta_distribuicao(cnpj=CNPJ, chave=CHAVE, nsu=ULT_NSU)
+xml = con.consulta_distribuicao(cnpj=CNPJ, chave='', nsu=ULT_NSU, consulta_nsu_especifico=False)
 ```
 
 * [Exemplo de como baixar todas as notas de fornecedores](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Distribuicao-1)
@@ -44,7 +44,7 @@ CHAVE = '' # deixar a chave de acesso vazia
 NSU = 50123 # baixar o xml do NSU especifico
 
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
-xml = con.consulta_distribuicao(cnpj=CNPJ, chave=CHAVE, nsu=NSU)
+xml = con.consulta_distribuicao(cnpj=CNPJ, chave='', nsu=NSU, consulta_nsu_especifico=True)
 ```
 
 ### Exemplo do Tipo 3 para consulta específica por Chave de Acesso:
