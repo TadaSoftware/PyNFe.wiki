@@ -8,3 +8,4 @@ Lista de empresas/projetos que utilizam PyNFe:
 * Nota Fiscal Rural (https://notafiscalrural.com.br)
 * 
 * **(Inclua sua empresa nessa lista)**
+.
