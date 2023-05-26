@@ -143,7 +143,7 @@ envio = con.autorizacao(modelo='nfe', nota_fiscal=xml)
 from lxml import etree
 if envio[0] == 0:
   print('Sucesso!')
-  print(etree.tostring(envio[1], encoding="unicode").replace('\n','').replace('ns0:','').replace(':ns0', '')
+  print(etree.tostring(envio[1], encoding="unicode").replace('\n','').replace('ns0:','').replace(':ns0', ''))
 # em caso de erro o retorno será o xml de resposta da SEFAZ + NF-e enviada
 else:
   print('Erro:')
