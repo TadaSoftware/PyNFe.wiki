@@ -46,7 +46,7 @@ while True:
             tipo_schema = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip/@schema', namespaces=ns)[contador_xml]
             numero_nsu = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip/@NSU', namespaces=ns)[contador_xml]
             
-            if (tipo_schema == 'procCTe_v3.00.xsd'): 
+            if (tipo_schema == 'procCTe_v4.00.xsd'): 
                 zip_resposta = resposta.xpath('//ns:retDistDFeInt/ns:loteDistDFeInt/ns:docZip', namespaces=ns)[contador_xml].text
                 resposta_descompactado = DescompactaGzip.descompacta(zip_resposta)
                 texto_descompactado = etree.tostring(resposta_descompactado).decode('utf-8')
