@@ -38,6 +38,8 @@
 
 [Emissão de NFe em Contingência](https://github.com/TadaSoftware/PyNFe/wiki/Emiss%C3%A3o-de-nota-fiscal-em-conting%C3%AAncia)
 
+[Impressão da NFe e NFCe](https://github.com/TadaSoftware/PyNFe/wiki/Impress%C3%A3o-da-NFe-e-NFCe)
+
 ## MDF-e
 
 [Consultar Status do Serviço](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Status-MDF-e)
@@ -51,6 +53,8 @@
 [Consultar Recibo](https://github.com/TadaSoftware/PyNFe/wiki/Consulta-Recibo-MDF-e)
 
 [Eventos](https://github.com/TadaSoftware/PyNFe/wiki/Eventos-MDF-e)
+
+[Impressão do MDFe](https://github.com/TadaSoftware/PyNFe/wiki/Impress%C3%A3o-do-MDFe)
 
 ## NFS-e
 
