@@ -133,6 +133,14 @@ nfe = serializador.exportar()
 a1 = AssinaturaA1(certificado, senha)
 xml = a1.assinar(nfe)
 
+# validação
+# ATENÇÃO: A validação não é obrigatória, usa-a para debug quando houver erros
+from pynfe.processamento.validacao import Validacao
+from pynfe.utils.flags import XSD_FOLDER_NFE, XSD_NFE
+validacao = Validacao()
+xsd_nfe = validacao.get_xsd(xsd_file=XSD_NFE, xsd_folder=XSD_FOLDER_NFE)
+validacao.validar_etree(xml_doc=xml, xsd_file=xsd_nfe, use_assert=True)
+
 # envio
 con = ComunicacaoSefaz(uf, certificado, senha, homologacao)
 envio = con.autorizacao(modelo='nfe', nota_fiscal=xml)
