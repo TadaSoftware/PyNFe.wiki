@@ -4,7 +4,7 @@ Instale a dependência da impressão do documentos fiscal:
 
 ou diretamente:
 
-`pip install 'brazilfiscalreport[damdfe]'`
+`pip install brazilfiscalreport`
 
 
 ## Exemplo de código
