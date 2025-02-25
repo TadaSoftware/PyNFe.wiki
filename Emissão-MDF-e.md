@@ -254,6 +254,14 @@ xml = a1.assinar(mdfe)
 # Gera e adiciona o qrcode no xml
 xml_com_qrcode = SerializacaoQrcodeMDFe().gerar_qrcode(xml)
 
+# Validação
+# ATENÇÃO: A validação não é obrigatória, usa-a para debug quando houver erros
+from pynfe.processamento.validacao import Validacao
+from pynfe.utils.flags import XSD_MDFE, XSD_FOLDER_MDFE
+validacao = Validacao()
+xsd_mdfe = validacao.get_xsd(xsd_file=XSD_MDFE, xsd_folder=XSD_FOLDER_MDFE)
+validacao.validar_etree(xml_doc=xml_com_qrcode, xsd_file=xsd_mdfe, use_assert=True)
+
 # envio
 con = ComunicacaoMDFe(uf, certificado, senha, homologacao)
 envio = con.autorizacao(manifesto=xml, ind_sinc=ind_sinc)
