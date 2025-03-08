@@ -7,6 +7,6 @@ Lista de empresas/projetos que utilizam PyNFe:
 * Lucro Rural (https://lucrorural.com.br)
 * Nota Fiscal Rural (https://notafiscalrural.com.br)
 * PainelConstru (https://painelconstru.com.br)
-* Dominium Connect - Sistemas de Informação [Todos os Serviços](https://dominium-connect.com.br)
+* Dominium Connect - Sistemas de Informação (https://dominium-connect.com.br)
 *
 * **(Inclua sua empresa nessa lista)**
