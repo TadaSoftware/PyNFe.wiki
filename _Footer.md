@@ -1,5 +1,1 @@
-Presente em nosso sistema GsisMULT
-
-estamos feliz
-
-https://www.gsisti.com.br/
+GsisMULT um sistema de integracao multi lojas: https://gsisti.com.br/
