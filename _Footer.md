@@ -1,1 +1,0 @@
-GsisMULT um sistema de integracao multi lojas: https://gsisti.com.br/
