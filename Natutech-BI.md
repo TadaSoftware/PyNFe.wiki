@@ -1,1 +1,0 @@
-Parece muito bom, estamos implementando em nossa aplicação 
