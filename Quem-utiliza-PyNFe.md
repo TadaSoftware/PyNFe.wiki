@@ -10,5 +10,5 @@ Lista de empresas/projetos que utilizam PyNFe:
 * Dominium Connect - Sistemas de Informação (https://dominium-connect.com.br)
 * Revin - Software House especializada em soluções empresariais customizadas (https://revin.com.br)
 * Risedata (https://risedata.com.br)
-*
+* Inffel - Sistemas para restaurantes (https://inffel.com.br)
 * **(Inclua sua empresa nessa lista)**
